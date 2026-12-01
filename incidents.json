@@ -78,6 +78,10 @@
       {
         "source_name": "Гал-Інфо",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFNaWURpQ0RzdjFEUURYbmkyMFJoYzRHazFwclhla1BqVTdRN2xQYWkyNVI3SHNWOUwzUk5kU3lxZ2N5NzF4VnRRZ3p1NEZtUG5mZ2hHckg5Y2J4d0NEY0NUMW9hUzdhbGQ4VGtZQXlQNXc1YnE4SjdmQTg3Y3IwRXB5OFAyTlB0SUVlendqUFo2THFnVHNRS214VmNTRXFRd2NjQ0hRNU9WQjlmMHJPNGpSSQ?oc=5"
+      },
+      {
+        "source_name": "dumka.media",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzY2a0VxQXM1OFh3c3hJUWE0X3ZFbklWR1JWalJFMllBa0lzZUdHbUtES0xtc2pWLXpSZlJvRXpnOXFuM1NST0tTZEk0N0xhODBWUThEMkF5X2xkVjVvV0NBekR5ZV95WWpydGFZNGRhVFpyamNwU1ZGLWNZbHNTeXM5RVZiOFA2LVBvM0N0SHRmVjc5dVZrWkdLX1Z0UUY3aGo1bDFPbkFfaWduR0dPMmpDaTk1alRobXRR?oc=5"
       }
     ]
   },
@@ -534,5 +538,20 @@
       }
     ],
     "is_recent": true
+  },
+  {
+    "date": "Mon, 30 Nov 2026 11:35:00 GMT",
+    "region_city": "Харківська область, м. Ізюм",
+    "facility": "спорткомплекс із басейном",
+    "description": "Пошкоджено спорткомплекс із басейном внаслідок ворожого удару з РСЗВ по Ізюму.",
+    "source_name": "Обрії Ізюмщини",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlBHNWR6TmY3YzMzbjh0S1Q4OE9rb3ZXODlaZzJGNzFhd0hHMEloeEZ2WXlSU0tQeEVoelJ2cHd0NFdKTEF2MGUtTEM5cWhSdmxfcWZKTC1Od0oxam16c3EzNDItVVpDUWt2T3U2SjY5YzlKUW5lcEE1UDJBUGdKbk9lOGlzNWw4dVd0c3I1eFk1NmdVVmpLWVhGRDBVdHg0UjhjME5yMEFZaHhmNjFVTUJHemtnSjhyaWZ3WlhiNWFYaEtId2lPS2xaTWJidw?oc=5",
+    "sources": [
+      {
+        "source_name": "Обрії Ізюмщини",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlBHNWR6TmY3YzMzbjh0S1Q4OE9rb3ZXODlaZzJGNzFhd0hHMEloeEZ2WXlSU0tQeEVoelJ2cHd0NFdKTEF2MGUtTEM5cWhSdmxfcWZKTC1Od0oxam16c3EzNDItVVpDUWt2T3U2SjY5YzlKUW5lcEE1UDJBUGdKbk9lOGlzNWw4dVd0c3I1eFk1NmdVVmpLWVhGRDBVdHg0UjhjME5yMEFZaHhmNjFVTUJHemtnSjhyaWZ3WlhiNWFYaEtId2lPS2xaTWJidw?oc=5"
+      }
+    ],
+    "is_recent": false
   }
 ]

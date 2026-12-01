@@ -91,7 +91,17 @@
     "facility": "ГРЛ-Арена",
     "description": "Постраждала «ГРЛ-Арена» внаслідок нічної атаки росіян.",
     "source_name": "Інтернет-видання «Полтавщина",
-    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9pVlBjTTVnbU5OdHBjOE91T3NLNnRUaHczUmkxVjBBZjJGay12V2doNXRGMTRzUkVJTTI2VHBRTGkxN1JN?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9pVlBjTTVnbU5OdHBjOE91T3NLNnRUaHczUmkxVjBBZjJGay12V2doNXRGMTRzUkVJTTI2VHBRTGkxN1JN?oc=5",
+    "sources": [
+      {
+        "source_name": "Інтернет-видання «Полтавщина",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9pVlBjTTVnbU5OdHBjOE91T3NLNnRUaHczUmkxVjBBZjJGay12V2doNXRGMTRzUkVJTTI2VHBRTGkxN1JN?oc=5"
+      },
+      {
+        "source_name": "Полтавщина Спорт",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BWlp1ZnZWeGRYOThaMEJUVmNBaXl3VGtCd1dqS2thNG1VaElFZFpGcDg2WldFeTNhLXJzUXZqaDloX0hNSWc?oc=5"
+      }
+    ]
   },
   {
     "date": "Sun, 08 Nov 2026 08:00:00 GMT",
@@ -430,6 +440,10 @@
       {
         "source_name": "РБК-Україна",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHN1cXZSX05ucG83cHcteFVVTzF2WVAyUXVGYlJCM25LZE8zMmVGbVZVdlkxTnV3TnFocHVRUFotdHloUTVNbjlpMC1KMFVlQWhqMm9zMm9ScXVybnp6VnBYRXNQQVh2Tm16TFkyRUdHLXlrT3phcVF3dkZRRFpZdkxjeTNHMkR5dVpkZWFqSmZyZGd4dlV2RWVR0gGfAUFVX3lxTE5ia2FlRkV4dlNEbW5Sa1RLdU1nMWxTbG9Sb2NRREFsRDNtSmpwM0dVM3FHamN2SkFrQWlaZS1MYVNoYVM2RUdKTVlOOFV4dXlCOXltdkhqSXNuZzllRjBTSGZVRUpyM3k4ZTdoY3VubTJka3F6UkFpZ2x2c3F4QVJrd2NIZFY2cnloMXhlT2Z5bHo0TVpaOUxpcWZLb0Zhaw?oc=5"
+      },
+      {
+        "source_name": "ТСН",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONm9uX2hGdXlUNzIxOU5MWlktNUZYeFVnT0dPSTZDT1hNNVJoQ0Nxa2ZQcEpnYW5SXzdGR3g5VkZaMnh1RENrdEhMMG1PaXBCb0ZkQTVBWHlZNFJDWVFRYVBkVmprWXpRSUt4bndwTE0weFMyOTR6ZnBmb01xOHFrRlYxVHlzTm9lODBITW5GTkE1UDUxX2tSTkJKRGtIR1o1dGljWGwzRlllQ2fSAbABQVVfeXFMUEhINUFIT0VUQk9ZY1ZwSzBHTWpTajNzeTE0VlFDQTdUZWM5UnZ4SVdnTGotYkU3ZjAzWk5uRE1fMXB0cUotME5DV2N2S29uUDZFRmdfRFhoUHpoZElNYnh0N3prenVMRklpNVhLYUtHSGMwWjE2MGFhRjFyeDRYNGQwRlNSM21iNm5iZmhobzNvdExGb0JxV2pGUG5veGlHbFFnVm1fSVVFM2dlbXdCZm8?oc=5"
       }
     ],
     "is_recent": false
@@ -553,5 +567,20 @@
       }
     ],
     "is_recent": false
+  },
+  {
+    "date": "Mon, 30 Nov 2026 11:35:00 GMT",
+    "region_city": "Харківська область, м. Ізюм",
+    "facility": "спорткомплекс із басейном",
+    "description": "Пошкоджено спорткомплекс із басейном внаслідок ворожого удару з РСЗВ по Ізюму.",
+    "source_name": "Обрії Ізюмщини",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlBHNWR6TmY3YzMzbjh0S1Q4OE9rb3ZXODlaZzJGNzFhd0hHMEloeEZ2WXlSU0tQeEVoelJ2cHd0NFdKTEF2MGUtTEM5cWhSdmxfcWZKTC1Od0oxam16c3EzNDItVVpDUWt2T3U2SjY5YzlKUW5lcEE1UDJBUGdKbk9lOGlzNWw4dVd0c3I1eFk1NmdVVmpLWVhGRDBVdHg0UjhjME5yMEFZaHhmNjFVTUJHemtnSjhyaWZ3WlhiNWFYaEtId2lPS2xaTWJidw?oc=5",
+    "sources": [
+      {
+        "source_name": "Обрії Ізюмщини",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlBHNWR6TmY3YzMzbjh0S1Q4OE9rb3ZXODlaZzJGNzFhd0hHMEloeEZ2WXlSU0tQeEVoelJ2cHd0NFdKTEF2MGUtTEM5cWhSdmxfcWZKTC1Od0oxam16c3EzNDItVVpDUWt2T3U2SjY5YzlKUW5lcEE1UDJBUGdKbk9lOGlzNWw4dVd0c3I1eFk1NmdVVmpLWVhGRDBVdHg0UjhjME5yMEFZaHhmNjFVTUJHemtnSjhyaWZ3WlhiNWFYaEtId2lPS2xaTWJidw?oc=5"
+      }
+    ],
+    "is_recent": true
   }
 ]

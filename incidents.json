@@ -1123,5 +1123,20 @@
       }
     ],
     "is_recent": false
+  },
+  {
+    "date": "Mon, 30 Nov 2026 11:35:00 GMT",
+    "region_city": "Харківська область, м. Ізюм",
+    "facility": "спорткомплекс із басейном",
+    "description": "Пошкоджено спорткомплекс із басейном внаслідок ворожого удару з РСЗВ по Ізюму.",
+    "source_name": "Обрії Ізюмщини",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlBHNWR6TmY3YzMzbjh0S1Q4OE9rb3ZXODlaZzJGNzFhd0hHMEloeEZ2WXlSU0tQeEVoelJ2cHd0NFdKTEF2MGUtTEM5cWhSdmxfcWZKTC1Od0oxam16c3EzNDItVVpDUWt2T3U2SjY5YzlKUW5lcEE1UDJBUGdKbk9lOGlzNWw4dVd0c3I1eFk1NmdVVmpLWVhGRDBVdHg0UjhjME5yMEFZaHhmNjFVTUJHemtnSjhyaWZ3WlhiNWFYaEtId2lPS2xaTWJidw?oc=5",
+    "sources": [
+      {
+        "source_name": "Обрії Ізюмщини",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlBHNWR6TmY3YzMzbjh0S1Q4OE9rb3ZXODlaZzJGNzFhd0hHMEloeEZ2WXlSU0tQeEVoelJ2cHd0NFdKTEF2MGUtTEM5cWhSdmxfcWZKTC1Od0oxam16c3EzNDItVVpDUWt2T3U2SjY5YzlKUW5lcEE1UDJBUGdKbk9lOGlzNWw4dVd0c3I1eFk1NmdVVmpLWVhGRDBVdHg0UjhjME5yMEFZaHhmNjFVTUJHemtnSjhyaWZ3WlhiNWFYaEtId2lPS2xaTWJidw?oc=5"
+      }
+    ],
+    "is_recent": false
   }
 ]

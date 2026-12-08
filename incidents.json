@@ -1196,5 +1196,50 @@
       }
     ],
     "is_recent": false
+  },
+  {
+    "date": "Tue, 17 Sep 2026 09:00:00 GMT",
+    "region_city": "м. Київ",
+    "facility": "спорткомплекс КНУ імені Шевченка",
+    "description": "Пошкоджено спорткомплекс КНУ імені Шевченка внаслідок російського обстрілу.",
+    "source_name": "LB.ua",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XdDZGRnRfcnpNRk9Cemx1UlZnTVc5SFJuZkZEakdsYS05VGZRRGRzYk1Qc2tHd2tvT1U1SmtLTE5aVmtMLTg4cEZIWjd1SU00bDBpOGcwR01OVlM5Z1Z6a2xqSV9qTUdBRWFXMkpPSlhYQXBw?oc=5",
+    "sources": [
+      {
+        "source_name": "LB.ua",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XdDZGRnRfcnpNRk9Cemx1UlZnTVc5SFJuZkZEakdsYS05VGZRRGRzYk1Qc2tHd2tvT1U1SmtLTE5aVmtMLTg4cEZIWjd1SU00bDBpOGcwR01OVlM5Z1Z6a2xqSV9qTUdBRWFXMkpPSlhYQXBw?oc=5"
+      }
+    ],
+    "is_recent": true
+  },
+  {
+    "date": "Tue, 01 Sep 2026 09:00:00 GMT",
+    "region_city": "Дніпропетровська область, м. Дніпро",
+    "facility": "стадіон місцевої школи",
+    "description": "Окупанти пошкодили шкільний стадіон у Дніпрі внаслідок атаки.",
+    "source_name": "Громадське радіо",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUtVV2ZJLUZMQW5rY1d1bHVlMDdGdFMxaTZMXzhrSUpQVU83WHBjUE15b1NLYnQ4eEU4RzdiTjFUaUMtS3AwTHp5Q2hmc2ZyVnl6c2ZpeWpzU21FOTNiQ2lIQ3VwSEhXVmtHUTBob0FqbGhlTWdlc3IwQjZjcFBSVDVlNkJVa3ZrMmlQeEJmckJCb1pGQWZMTVlTUmlzZHFwQTRfNlFxbFVuRkF0VTRPQWlUV2l5V0JEZ3JNczJZTWw?oc=5",
+    "sources": [
+      {
+        "source_name": "Громадське радіо",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUtVV2ZJLUZMQW5rY1d1bHVlMDdGdFMxaTZMXzhrSUpQVU83WHBjUE15b1NLYnQ4eEU4RzdiTjFUaUMtS3AwTHp5Q2hmc2ZyVnl6c2ZpeWpzU21FOTNiQ2lIQ3VwSEhXVmtHUTBob0FqbGhlTWdlc3IwQjZjcFBSVDVlNkJVa3ZrMmlQeEJmckJCb1pGQWZMTVlTUmlzZHFwQTRfNlFxbFVuRkF0VTRPQWlUV2l5V0JEZ3JNczJZTWw?oc=5"
+      }
+    ],
+    "is_recent": true
+  },
+  {
+    "date": "24.07.2026 о 09:00",
+    "region_city": "Київська область",
+    "facility": "приватний спорткомплекс",
+    "description": "Влучання у приватний спорткомплекс на Київщині внаслідок російської атаки.",
+    "source_name": "РБК-Україна",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbE52Q0RDTXBPb1VORlIwQ3BwR3FrZ0hZdlNuRmZ2c0FWTmY0ZGstMmVVYjRTajhKVHdHZnN0Y1lOYXRQMWRtUFRHT3J0LXc2SEdvMEtrY1k5OFdDRDFBZkJqb3kwRkFBNjVoRHB0TDhKQ1F6bTRwQkRycGpyZmJtZEg5bnA3cnU2d0VqMFhBb1ZfLVnSAZgBQVVfeXFMT2Y5M0NBOUlYZ1RJUERqdUxKY3h6T0o2ZU41ZHpXR2ZUb1R3ZTVhNHdEaWVyQjhkZnRQZU4wMHdqOHhxaW1YcUdVZEpLMVJyX3BjNEhoVkJPWXpRdUdlME9YdnJWX1lmLXA1ZVB5T1NDUWlwYlZeOHZyZ0t5U3VLLTZTaDhvTlh4emwxSWNiNXFUNVhDbkdoYkU?oc=5",
+    "sources": [
+      {
+        "source_name": "РБК-Україна",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbE52Q0RDTXBPb1VORlIwQ3BwR3FrZ0hZdlNuRmZ2c0FWTmY0ZGstMmVVYjRTajhKVHdHZnN0Y1lOYXRQMWRtUFRHT3J0LXc2SEdvMEtrY1k5OFdDRDFBZkJqb3kwRkFBNjVoRHB0TDhKQ1F6bTRwQkRycGpyZmJtZEg5bnA3cnU2d0VqMFhBb1ZfLVnSAZgBQVVfeXFMT2Y5M0NBOUlYZ1RJUERqdUxKY3h6T0o2ZU41ZHpXR2ZUb1R3ZTVhNHdEaWVyQjhkZnRQZU4wMHdqOHhxaW1YcUdVZEpLMVJyX3BjNEhoVkJPWXpRdUdlME9YdnJWX1lmLXA1ZVB5T1NDUWlwYlZeOHZyZ0t5U3VLLTZTaDhvTlh4emwxSWNiNXFUNVhDbkdoYkU?oc=5"
+      }
+    ],
+    "is_recent": true
   }
 ]

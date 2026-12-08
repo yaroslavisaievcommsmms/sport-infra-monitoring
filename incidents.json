@@ -234,6 +234,10 @@
       {
         "source_name": "MY.UA",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQazVyY2FQbldEMzFwNWc2bjhObkd3NjJhaGZQSjBFWENQWGhFdF9VdG9EdXFacTZpelRCUnlrVUNEVkIxNlF1V3pXalNoVGJnVjczLWJIOWlUcWhKRXMtcXpoLVVJVVI1Y0lhOHdNRXZHd09IRFAxVzg5MG16czR4ZDg1ekZkNFd2ZU81QWVFRklDd1VwNzVocGR6cWNfZVdLRlFheDVUMnhyVi1FUWltR1JYdmV3bXNIeGFMTHFYU0JDYUJvT05LWk5GWE0zTE0z0gHSAUFVX3lxTE1KbG5XaXNHb1dWcE9jaHFMSU9zRk9LeGtDbklMb3dTaUJNajBtcks3cXVDSmFEWlYwcVRoOHEzOHBjaHdUaWgzSjBHRWxLZ2hfV1k4eGtDUWNHblRhQmc2NWhIa2JWckVoRFM5cnZ2OThUaERFRU1tUDg4RmJwc09NTFVLM3NSR0FvZlJ1b2dxTzd1WENsVnVIUE43cDFPdERub2JRVzFESmFKMDNkcHVQbjlJMkpCUjJfZ0VRc0kweXJHUUY0a1VaRzR0amd4MXk4dw?oc=5"
+      },
+      {
+        "source_name": "NikVesti",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTTg1aEtZSGdjSWdQWFE1OXUxOTV5dWlJc3RNQThOQzd4cmhtQldfbFRNVDM0OUVPNURlV1l5UkdZV051bGRtZnNQR1dYcElOY05ndUNXSkI3U1FORHhGRjZwS0pOYm1qd0lTcVdtXzJPLTUtQ1VMUldDUnI3SjFVRzA1c29GSFpTSnd5VmxVOTdUcFRjZlY0VlVJZ2VfbzB4UDE1bmU4MznSAa4BQVVfeXFMT09aSjFoUGozWTNPOGoxMmRidk1LZk9kaDZibzdxaU14S0hlTm56emdXemVyOGExZk9oS040T21tTlJrRDJleXcxY19TaHJ1MTdvR0NjQ0NSbDlDaWxWVmNsUFJmWGJLTjVSZXZZdzhfMWJfRDF3UUJweHZkMzFNRldSOHFVQXAyQk04NURKNTdHUHlTTkpBSlpFaGMwNC0yRjVLQzlDMGtvM1BzS0Vn?oc=5"
       }
     ]
   },
@@ -342,6 +346,10 @@
       {
         "source_name": "ИА МедиаПорт",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdU1Cb000VEFjOXBxOEFvdGRBM1B4aFhKb3lCd01STi1CTXY5OE5sYWhrZXhyVW1GY2Z4RUFRSExWQkI1ME1GOUVjaGtRc1QtakFnMFVJOHRFcGFEV2M2eGpmUWduaTNfWTR1MWVZUWZtdDN0dnRBd3IwMENuV19SQkJ1X19nQQ?oc=5"
+      },
+      {
+        "source_name": "РБК-Україна",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjVkNVdxblU4SzRWa0ptRmk5RVR2VWVyNlpiTmNVTXI2UzRZdUpiTFpXa3U5Y3pNbzBBZnNERnhfQ3VmVXg4b2RINlhEUXR4VWdJMVVGWVZLQ1JqbnlVUmo0bHBGM18xYldSLVBCVVp1WndXX1YxN1g3VWV6aUV2eFNVV3lTclZrWnZOdk5n0gGTAUFVX3lxTE1pT2RiUHY4ZmdRUTNxcEptMi01blJDVGxfQnNjZkZQcEloMC1OeThEbk9McGhXcXl5Y3dpRFV1Vmp0YnJYQW1KSjgxZHRZaWhYOEw5azJQRTlERGlLNUNwNGxmeW4wa2taVmIxeGt6OVlTN01ra0N0U3cxOHljTjlhakd0dVFiUGhNa3ZEd2YzZnRySQ?oc=5"
       }
     ]
   },
@@ -1241,5 +1249,20 @@
       }
     ],
     "is_recent": true
+  },
+  {
+    "date": "27.08.2026 о 09:00",
+    "region_city": "м. Київ",
+    "facility": "стадіон імені Лобановського",
+    "description": "Внаслідок російської атаки пошкоджено стадіон імені Лобановського в Києві.",
+    "source_name": "Інтерфакс-Україна",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByUUhsd09IWlA5UjdjblBhektwWnc1SEJyMmc2cG5UaV9JTWlpeEppZk9MMmZSSFBmaXZPRW50VEYzVWRHaGFzM3BVZkhhZXZibFlnSVBsSmhtVkZtbmfSAWNBVV95cUxPVm85M0JWZGdYT2tVX21GaWNjak1tekt1cGJSenVTbVB5Smhjd1BpbWRKOXdHbjZVYXpiOUVsRTViOHhBTmhmU0FKek1VbHd1bWNvM0tfWFh4enhjbmRQQy1YaGc?oc=5",
+    "sources": [
+      {
+        "source_name": "Інтерфакс-Україна",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByUUhsd09IWlA5UjdjblBhektwWnc1SEJyMmc2cG5UaV9JTWlpeEppZk9MMmZSSFBmaXZPRW50VEYzVWRHaGFzM3BVZkhhZXZibFlnSVBsSmhtVkZtbmfSAWNBVV95cUxPVm85M0JWZGdYT2tVX21GaWNjak1tekt1cGJSenVTbVB5Smhjd1BpbWRKOXdHbjZVYXpiOUVsRTViOHhBTmhmU0FKek1VbHd1bWNvM0tfWFh4enhjbmRQQy1YaGc?oc=5"
+      }
+    ],
+    "is_recent": false
   }
 ]

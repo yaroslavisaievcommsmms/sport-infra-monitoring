@@ -102,6 +102,10 @@
       {
         "source_name": "Цензор.НЕТ",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFpzREJQV1g2M1U0NVJNdFI2TVBpM1VWUDA2NEVxd1FIRWsxeFlzVGRVdXJKWWhjNG9zUGZUaWJMdGNDRk41aUcyV20tcUdyRE02WkZlRk1JQm9LTmstUDVHZW1GWFppMVJweExaZ0pTVURscmExREdUWHVEQUJPSUFxYllDSWl4SFFjd05qOTF0NXpjdUR4Ui1iazZwelpkUUxSdUlVRm4zbXpUbDhNWlo3S0xEczZ4anoxcWwyUkdZdDh5?oc=5"
+      },
+      {
+        "source_name": "РБК-Україна",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUFtR2JRQ1pkZ3Q2SVZOZW1md0VzaVB0aUhxNTl3RVNybTExSzQtdU5JcVVYdFV5ZFNtV1hLbkU3ZmdRR0tzX1RGN01MRVVVZmVBN2JLZGVLYXBlRmp0TURwUzBiaEpHSXY4OGRQbEZNWmtUNEF1X3lpY2NFdEhWaXU2RnF1VHYyNzF4N0RiZm4tSGlrVDF6OTBLcjJaUdIBowFBVV95cUxOWGt0OTJBTDl4dUxiVElwNi0yVnVUYU1uZVV6dFBSdmNVZjZ4Z2thVC10SGVjRGh6T1NnLTdBNmlaUThUZnhkOEg3RDVsdGZiOXQxOGpOaWhDd1BhVWRiVF9ZM0VsMTJvUmFfeHplelB4MmJQYmxpNzlPcnp2b2xtM0JSMUU2V09Bd0V6UURXNTExMVdUZTRuSnpVMk5KSEp4akhv?oc=5"
       }
     ]
   },
@@ -1391,5 +1395,20 @@
       }
     ],
     "is_recent": false
+  },
+  {
+    "date": "12.12.2026 о 16:09",
+    "region_city": "Дніпропетровська область, м. Дніпро",
+    "facility": "стадіон «Дніпро-Арена»",
+    "description": "Пошкоджено стадіон «Дніпро-Арена» внаслідок ворожої атаки безпілотниками.",
+    "source_name": "Слово і Діло",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2UzbWxMNzNxS2VYakI4aHY1QVYwWDI4WkZ0aVJZWk82SFJ5REh1MERMRFNPMmtGcVBtMFhXbTQyY2tWTC1vRUF6SzQ2c1ZlUFlTdGs4aTZVRFNMX3pKSnBQZzB2eGF1clVtZDYtRndmTVFWeW91V2dzTmZ3U1Bsc2E0OWZ1a1lwZXVNd2NhWDZwZ1ZsOGoyV2VMZlNreWVUeFpsdE5DMVZybGl3cm94RGx5TFFHbTNScjhv0gHAAUFVX3lxTE1FUlVMa21KcWViaGZDRUk1TzEtRW5VQnI4Zy12M29Rd2xwcUhfaEtPQUFhb3pVMFg2YS1RNG1NbVdpTGIwMGV3elpVMVVpemF2d3VlQTJCVWh2UzNoaGtiU0l6MzVuMHh6VmdVUEE3QVFMTlJjQU4zM2FfanRHWTVOUV9vTTAtd3U0NDZwSkVnRFlDM0p0ZVFvSmNFRDREemo1ZXJtYVRka195Q1dJcUlaQS1aUE5yLW9mSmZtX2FsWg?oc=5",
+    "sources": [
+      {
+        "source_name": "Слово і Діло",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2UzbWxMNzNxS2VYakI4aHY1QVYwWDI4WkZ0aVJZWk82SFJ5REh1MERMRFNPMmtGcVBtMFhXbTQyY2tWTC1vRUF6SzQ2c1ZlUFlTdGs4aTZVRFNMX3pKSnBQZzB2eGF1clVtZDYtRndmTVFWeW91V2dzTmZ3U1Bsc2E0OWZ1a1lwZXVNd2NhWDZwZ1ZsOGoyV2VMZlNreWVUeFpsdE5DMVZybGl3cm94RGx5TFFHbTNScjhv0gHAAUFVX3lxTE1FUlVMa21KcWViaGZDRUk1TzEtRW5VQnI4Zy12M29Rd2xwcUhfaEtPQUFhb3pVMFg2YS1RNG1NbVdpTGIwMGV3elpVMVVpemF2d3VlQTJCVWh2UzNoaGtiU0l6MzVuMHh6VmdVUEE3QVFMTlJjQU4zM2FfanRHWTVOUV9vTTAtd3U0NDZwSkVnRFlDM0p0ZVFvSmNFRDREemo1ZXJtYVRka195Q1dJcUlaQS1aUE5yLW9mSmZtX2FsWg?oc=5"
+      }
+    ],
+    "is_recent": true
   }
 ]

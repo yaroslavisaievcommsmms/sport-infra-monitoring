@@ -378,6 +378,14 @@
       {
         "source_name": "Цензор.НЕТ",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFpzREJQV1g2M1U0NVJNdFI2TVBpM1VWUDA2NEVxd1FIRWsxeFlzVGRVdXJKWWhjNG9zUGZUaWJMdGNDRk41aUcyV20tcUdyRE02WkZlRk1JQm9LTmstUDVHZW1GWFppMVJweExaZ0pTVURscmExREdUWHVEQUJPSUFxYllDSWl4SFFjd05qOTF0NXpjdUR4Ui1iazZwelpkUUxSdUlVRm4zbXpUbDhNWlo3S0xEczZ4anoxcWwyUkdZdDh5?oc=5"
+      },
+      {
+        "source_name": "Ґвара Медіа",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSkh5XzFDOFVtOGRnQXVGeE9JNFh6bjVkajFnX21QOVctcG1tVmZvZFBZX3Z3R0d3QzJpUzIwXy1ZU1FIVjc0QWdNcUthaG1vQmV4YXlmN2ctbmtaSElXN1l3NUtEbUZaUHh4MGU1MHNNYklyVW1ZbVA1VjIwekMzUDFkenR4cDZ3Y29WN2xKUC1aMFU?oc=5"
+      },
+      {
+        "source_name": "Харків Тудей",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNclhlazIwdzQwMHVaWElfakEzeGNyM0htdFdtcGFsUU1qS1pQdUM4NFU3MnNCUjd4d0YySWt0MUpGTlJXLVhjbEVFQy1qWGFGcTdVQWtOZTBjU0FfUkwweVNJWmpZNlNsQ1FXc0xuTXRoaHZhZUxERHhhRTliZ3ZiVm43RdIBjgFBVV95cUxQX1BNeF84TFFobHZndTN5aWc4Znl0Q1BPZkUyOHBqYWVvRGpMWERHd0pMX2ZMX0UzZE1vLW5lVGNHZWc4S3BtUVdXaXJCTUdoMjZsdFFFbTdFSFBUbmNOaGNEQXRhSGl5b3VHdENqU2hXeGx1eEVvSWRLTHJzYXFRTHJXMWhMbWtCXzhGTVpB?oc=5"
       }
     ]
   },
@@ -1261,6 +1269,10 @@
       {
         "source_name": "Махала",
         "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQckJEaTQwVEZJT25PejdxcFhKY09OQU9VSVY1dGNyMDdoaS1hY1RsSk5neFVQM1k0cXZfWXc3UTM1dEVtQmpIYm1vbkpFZEJiUWJBOHNTSEVud2dQSzh1cDFiYkFKUk52RmhJQzdsOVk1OElRODN6eGtCS2NfWjBqUGpwUDVRM3RLTlBaWGE4UDZ6bkRJV3pmaDNKNWRaU1VDTUtacXYxNUpUNFNxUmlDVmw1RFlmOTdnY2NlQnNIYTZJMnJzcTl3anBSX0JYNE1pM254NlU5Q3lHS2VMaXZhZ21uQTM4LW1qbnRubDJzRHFPXzFsM2RaWE9KZw?oc=5"
+      },
+      {
+        "source_name": "УНІАН",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdUxqb0tlTUdOYVpZaWNpTkpENF9mWlVOaHdyaW54d3NsSlBKUWdLX29RakZUV2ltYU1Qa0szQVMxMndyU0FJZ0otRHZ4RkE1aHdnSk5vNDVUdHJZdE8xcC1KU2FrbXhkUzFaOUFuT1hJWU9kcmdmUWg1M0xtWjNxLVh4aWNVd3F0MDRSMXFITTY4dkhJZnlXZzdNdmxfRUNYMmhsY0N6RzNWNkF2MlRpVXZRby1jUnVXdm9EVWtKTDFoVXNM0gHKAUFVX3lxTE8tcnl4ZFVfNzdiOTZ0V0w1R2tqanNiMGt1N0o2WUJtLVRWVjVfNFJxT1ZKU1hiU093Q0xPUnhPbGlRTXJYbWZURUU4alV2VE1PV1dtS0RHUUVNVHVPWnpoeUcwcmQ5WEFCcWEyNkR6UEtPYWFKR2hEYmF2NnBDZ1Z2bGRqRTVXZWYwX1l6LVpsX1BVS2hQRFh0VTcyaXlVX29DcDRFdmpwUGowbHZpcFptR0NEbi1kcWZFS3N3SGtLTy1KZ1JwNEtidUE?oc=5"
       }
     ],
     "is_recent": false
@@ -1471,8 +1483,42 @@
       {
         "source_name": "ukranews",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVEt3aHFkcHhlb0p5OUdNblVsYW5ldUJrOXhsSF9CMk9hNXdMMlhRM1RQRXlkU3hRejVOcHo1Q1dIWVMtYjJLbzRhb3RYYmp0OFpYb0RXS05uN0pNTjAwVndLOUxKUkRyazVFb0NOYWhZSW45WlUwNDRsWmtsb1FXUWxsRnQ4emxCQnlja0U0eGx2Sno0WDRZeXZybWpGaWIzR2ZLV3Nmb2E5WmVNR3VEbG5IUWcyY2hYWkxNRUplV1dldlBHcC1KSWQ4c9IB0AFBVV95cUxOSU9oWUV3R2c2N1p0Z0pHaEFTVDhlbjVwckhEUjRXR3ZnbHhMdWlvVnRNbENQMlVNbXBXNlh0TThObDMxRTJUMUtCNkJQU2lPLW9Dd0RVbjhRS1BWcHZiQWREYk85NFZmTFM5bDZHX09YWG5oaW9VSU5qWTVCSmtCbmlfMXhocC1TMC1icFp6YkNFWFczQ29STjZKX3pIelduYkF5RWQwQXNRV2JDTEJhRDJEQ25Obmd0b2IyQlBrV2UycnpQenZNbzIzS3ZfWHNY?oc=5"
+      },
+      {
+        "source_name": "ТСН",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOai1sQjk0NmtUOFZoLXh0Ym5qSzZ3YUsycXk0WEpDSy1pVFNndWNidE1QWnZUczdqNUVsM3dxRkJuMmZHb2VUUk5yYzN0T1VIaldkeUhlRjhJOGFhMkpJNDVwaFlKWXUwQkttY1RRVFQ0VGItVXNaWkxOZHdFOEluYVJ4bzgzSjFDcUMwU3lvT2NxVTM2NVJ0V204QnJLN3h1OUFEX1c1NE10aTJjVWRLclB3TnhKOE9CcUoxRTY0ZjJmNERzS0FlQ0xiaTFWU0JnU08yV09WQjBhTEhrVzcxNk5oUdIB4wFBVV95cUxOai1sQjk0NmtUOFZoLXh0Ym5qSzZ3YUsycXk0WEpDSy1pVFNndWNidE1QWnZUczdqNUVsM3dxRkJuMmZHb2VUUk5yYzN0T1VIaldkeUhlRjhJOGFhMkpJNDVwaFlKWXUwQkttY1RRVFQ0VGItVXNaWkxOZHdFOEluYVJ4bzgzSjFDcUMwU3lvT2NxVTM2NVJ0V204QnJLN3h1OUFEX1c1NE10aTJjVWRLclB3TnhKOE9CcUoxRTY0ZjJmNERzS0FlQ0xiaTFWU0JnU08yV09WQjBhTEhrVzcxNk5oUQ?oc=5"
       }
     ],
     "is_recent": true
+  },
+  {
+    "date": "26.11.2026 о 10:00",
+    "region_city": "Харківська область, м. Харків",
+    "facility": "басейн",
+    "description": "Росія атакувала басейн у Харкові, де тренується збірна України з артистичного плавання.",
+    "source_name": "Главком",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2JMdllFYTNNbHJoMGJ1R2lpRkZfNUV5Tnh4dnJzQV9ZampGZUhoUGw0MGI3WWwySTVVVnJIck81Szc2OE1SenJFY1BMcXhoLVE2bFNlcGJmcnBlVnJXa2REQ2ZTQ3ZJWXZlUGN3eF81aENnZjJBWm5WSWJNaXJwUFZVMTEyM3J3cV9ZRmF0SnBWRFloYmdYM096RjUzM082NXBOdnBCZlBQQlFIUU5aVUI5X3k3bGQ2MjJJdHFScTJOMjFuZlhuUWRVODdhaUHSAdQBQVVfeXFMUDQwZTZrWlZHclRxd3l3aDJBLVVCdUg0d3NDSTZvd1NBaGJYMzlLdmdzTmdxbHVicEgwVmVYWng2Y3A1WnZzUFFSd2VJT0x2RTdvWFBMa2gxZ09SV2xuOERtaUVpZWM4UVl2V0dQN3JWeWxsVS1ZYVE0azc0cUF5N0pyWmRTc2R5eWs0THNDSE1jZnJ5OFFjb2dndkdBOTRybDJQUGR3MUVUcE1HakhmUlk2WjZrdjVxWW81Ym5OdjVTWkRsOUVvTUtHYS10TVdQSG5IcU8?oc=5",
+    "sources": [
+      {
+        "source_name": "Главком",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2JMdllFYTNNbHJoMGJ1R2lpRkZfNUV5Tnh4dnJzQV9ZampGZUhoUGw0MGI3WWwySTVVVnJIck81Szc2OE1SenJFY1BMcXhoLVE2bFNlcGJmcnBlVnJXa2REQ2ZTQ3ZJWXZlUGN3eF81aENnZjJBWm5WSWJNaXJwUFZVMTEyM3J3cV9ZRmF0SnBWRFloYmdYM096RjUzM082NXBOdnBCZlBQQlFIUU5aVUI5X3k3bGQ2MjJJdHFScTJOMjFuZlhuUWRVODdhaUHSAdQBQVVfeXFMUDQwZTZrWlZHclRxd3l3aDJBLVVCdUg0d3NDSTZvd1NBaGJYMzlLdmdzTmdxbHVicEgwVmVYWng2Y3A1WnZzUFFSd2VJT0x2RTdvWFBMa2gxZ09SV2xuOERtaUVpZWM4UVl2V0dQN3JWeWxsVS1ZYVE0azc0cUF5N0pyWmRTc2R5eWs0THNDSE1jZnJ5OFFjb2dndkdBOTRybDJQUGR3MUVUcE1HakhmUlk2WjZrdjVxWW81Ym5OdjVTWkRsOUVvTUtHYS10TVdQSG5IcU8?oc=5"
+      }
+    ],
+    "is_recent": false
+  },
+  {
+    "date": "15.06.2026 о 09:00",
+    "region_city": "Дніпропетровська область, м. Дніпро",
+    "facility": "басейн Індустріального коледжу",
+    "description": "Басейн Індустріального коледжу в Дніпрі було зруйновано внаслідок ракетного обстрілу РФ.",
+    "source_name": "Tribuna.com",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQckRHaV9xbHBZc05iVTUxTUlvQWFjdHRvdHpGclcyRTjjVU9ZYVFBYUM3WjZCNnowdFJ5dmZPSlZtZ2lvdUZvT0FlZTBaMVdjRk1HNXZmVUhMbk5CUVB1SGpDVjI2ZzBEY1lyS1FPdWVTQXhJQWFkTHJyeWtnajJGWUktWElLOXZ6UnBlSUQ0NWlaUVlBQzhaWVJXRTQxU1dIT19DYVFBMG5xUdIBrwFBVV95cUxQNTNjX0FfVjN0czRSeHZfU3RfSURwM2ZOeWE4X0dGMXRYY0M1TGI5SWxQOWJycUZPa1hQRHl1Z0dPZlZ3NHp5VTNaSUZaNlZ0UWJ3SDNfZmEtd2hROEljZDBFY1BaQ1cyZ1MtMnVfNG52VTJQTkNWcjRCcXVDY3pwOVNsTVlLcHJoUEdMX1RGWFVpQVcxV2RQWUZ0T3pCaGo0SGU2NHJTV1VTcUtkV3RN?oc=5",
+    "sources": [
+      {
+        "source_name": "Tribuna.com",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQckRHaV9xbHBZc05iVTUxTUlvQWFjdHRvdHpGclcyRTjjVU9ZYVFBYUM3WjZCNnowdFJ5dmZPSlZtZ2lvdUZvT0FlZTBaMVdjRk1HNXZmVUhMbk5CUVB1SGpDVjI2ZzBEY1lyS1FPdWVTQXhJQWFkTHJyeWtnajJGWUktWElLOXZ6UnBlSUQ0NWlaUVlBQzhaWVJXRTQxU1dIT19DYVFBMG5xUdIBrwFBVV95cUxQNTNjX0FfVjN0czRSeHZfU3RfSURwM2ZOeWE4X0dGMXRYY0M1TGI5SWxQOWJycUZPa1hQRHl1Z0dPZlZ3NHp5VTNaSUZaNlZ0UWJ3SDNfZmEtd2hROEljZDBFY1BaQ1cyZ1MtMnVfNG52VTJQTkNWcjRCcXVDY3pwOVNsTVlLcHJoUEdMX1RGWFVpQVcxV2RQWUZ0T3pCaGo0SGU2NHJTV1VTcUtkV3RN?oc=5"
+      }
+    ],
+    "is_recent": false
   }
 ]

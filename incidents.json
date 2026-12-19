@@ -1555,5 +1555,20 @@
       }
     ],
     "is_recent": true
+  },
+  {
+    "date": "18.12.2026 о 18:19",
+    "region_city": "Вінницька область, с. Крижопіль",
+    "facility": "спортзал школи",
+    "description": "Пошкоджено спортзал школи внаслідок російської атаки, є постраждалі.",
+    "source_name": "Rubryka",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85ZHM3SGxKWHp2dlFhQjhXRURfd21xSDNjbWdIcFVOSzVoTmNPSVBIWFY1YVg1Rm9tcjFRSDJoRVZvajFmTFE3UlZsNWdsNjR3NFlFVkc1TFdsbXZia0toVkpJTVRiN3JCaDFya3p1OA?oc=5",
+    "sources": [
+      {
+        "source_name": "Rubryka",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85ZHM3SGxKWHp2dlFhQjhXRURfd21xSDNjbWdIcFVOSzVoTmNPSVBIWFY1YVg1Rm9tcjFRSDJoRVZvajFmTFE3UlZsNWdsNjR3NFlFVkc1TFdsbXZia0toVkpJTVRiN3JCaDFya3p1OA?oc=5"
+      }
+    ],
+    "is_recent": true
   }
 ]

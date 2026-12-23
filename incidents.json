@@ -1531,6 +1531,10 @@
       {
         "source_name": "FaceNews.ua",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RMnRMdjBSU25NTUxINjlQckhpWWZneWplNWl5RGl0QVgtaFBESnNLcmlnUUxncEFPRWtsZ2p1cXFiVlMyQlpJZHpaTVJ2ZXBBb3hJ0gFeQVVfeXFMTjFGNnYxR0V6azNQZUprQlg1ZUxybnlZU2J6NTdMaDZoVzFOLTBDSDY2ekFmZ3YwZktyT0JvZURnTm53eVZWVEd3Z19OX1BiYVdoQlZvSVduQ1AwMzQ2QQ?oc=5"
+      },
+      {
+        "source_name": "РБК-Україна",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3hNaEdxb0VjcEplelMwbXl5eU8wU01qSkR5VFIzYXdzaldnanFKMDBjZWdXMDlmYkZfLWxnYmsyZm5wbXVIcGE2ek9HSnNNV2NVUGhFQ3FURkxjWjREVTBDSFpwLWlDc0hQd2MwbGhIUFZlbnBLYURVNWNCVV9xaUp2cHpXVWo0N3FNRmJqdEV1WmdremVLOF9XZVnSAaIBQVVfeXFMT3dQVGg2ZG1CTHZRbEkxSi1GSloyS2l0T2hOTU1XWFFidU1GQUJDaklHT1dWMEd1WTc5dGh4WExqMUpnMjBMRnVPbndTdTYwODNRZElDVjFGM1dtNjJDby1MdHVpUmxCM01UYW1wMUVJWml1Q28yaGNDWGVRVm9CcEtYbS1QY1JKU0xhMURFYlJaQkltYnI5NDhhYVZqeHNRb013?oc=5"
       }
     ],
     "is_recent": true
@@ -1646,6 +1650,51 @@
     "region_city": "Вінницька область, с. Крижопіль",
     "facility": "спортзал школи",
     "description": "Пошкоджено спортзал школи внаслідок російської атаки, є постраждалі.",
+    "source_name": "Rubryka",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85ZHM3SGxKWHp2dlFhQjhXRURfd21xSDNjbWdIcFVOSzVoTmNPSVBIWFY1YVg1Rm9tcjFRSDJoRVZvajFmTFE3UlZsNWdsNjR3NFlFVkc1TFdsbXZia0toVkpJTVRiN3JCaDFya3p1OA?oc=5",
+    "sources": [
+      {
+        "source_name": "Rubryka",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85ZHM3SGxKWHp2dlFhQjhXRURfd21xSDNjbWdIcFVOSzVoTmNPSVBIWFY1YVg1Rm9tcjFRSDJoRVZvajFmTFE3UlZsNWdsNjR3NFlFVkc1TFdsbXZia0toVkpJTVRiN3JCaDFya3p1OA?oc=5"
+      }
+    ],
+    "is_recent": false
+  },
+  {
+    "date": "23.12.2026 о 13:35",
+    "region_city": "Дніпропетровська область, Сурсько-Литовська громада",
+    "facility": "спортзал",
+    "description": "Пошкоджено спортзал внаслідок ворожої атаки на Сурсько-Литовську громаду.",
+    "source_name": "Суспільне | Новини",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSndMbFdCSUhBRW1BTmZkTnl3VVFzaHVuUUtUSFZudnRUNUhGV3hKSjQ1Qjd3RHhlMTN2QWh2SnFmLXhTVXFOVUtxdDdsX2JJNHU1d2Z6UXJIeWNtTHNjNUZyZGM4azFmcm5WdUNvUk1SNHZ5YkpTZzNISHNjWHo3UzlhVi1GWUlsWW5PcWw0bnotNzh1Ym5rNjNMQXBCTzFWQ2NhQl80and5UVI4WjE2ZEw1a3dhd2k5cEp0MU50cy1IZWR0YmJMTUtzMnBTd9IB0wFBVV95cUxPUmNsa3pXbG5GdzQybmExTjhOaTFXLVhOX2QzSG1iQzdyWEs1UDV5dk5SLU9lUWZqT3RoLTR4WC1lcHI4TEpNRU5PTHI0MlJoWVJabTJOV3M1Z1BKdHlueklXaG9idDBJN1NDNmFNVzlNMGt6Y2d5ZmhHNkR1LUM5eHFvRjk4NEQtOXF4Tk5xQUxBdTdvWGMxV0ZTRlZwVGYzTkMxU1dBSmlKeEhSdE9kaTl2dGhsbVJzZ3RHUmYyQVVUdVM4bVEweEw0VndtVVdyUDZV?oc=5",
+    "sources": [
+      {
+        "source_name": "Суспільне | Новини",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSndMbFdCSUhBRW1BTmZkTnl3VVFzaHVuUUtUSFZudnRUNUhGV3hKSjQ1Qjd3RHhlMTN2QWh2SnFmLXhTVXFOVUtxdDdsX2JJNHU1d2Z6UXJIeWNtTHNjNUZyZGM4azFmcm5WdUNvUk1SNHZ5YkpTZzNISHNjWHo3UzlhVi1GWUlsWW5PcWw0bnotNzh1Ym5rNjNMQXBCTzFWQ2NhQl80and5UVI4WjE2ZEw1a3dhd2k5cEp0MU50cy1IZWR0YmJMTUtzMnBTd9IB0wFBVV95cUxPUmNsa3pXbG5GdzQybmExTjhOaTFXLVhOX2QzSG1iQzdyWEs1UDV5dk5SLU9lUWZqT3RoLTR4WC1lcHI4TEpNRU5PTHI0MlJoWVJabTJOV3M1Z1BKdHlueklXaG9idDBJN1NDNmFNVzlNMGt6Y2d5ZmhHNkR1LUM5eHFvRjk4NEQtOXF4Tk5xQUxBdTdvWGMxV0ZTRlZwVGYzTkMxU1dBSmlKeEhSdE9kaTl2dGhsbVJzZ3RHUmYyQVVUdVM4bVEweEw0VndtVVdyUDZV?oc=5"
+      }
+    ],
+    "is_recent": true
+  },
+  {
+    "date": "12.12.2026 о 10:00",
+    "region_city": "Дніпропетровська область, м. Дніпро",
+    "facility": "стадіон «Дніпро-Арена»",
+    "description": "Пошкоджено стадіон «Дніпро-Арена» внаслідок російської атаки безпілотниками.",
+    "source_name": "Слово і Діло",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2UzbWxMNzNxS2VYakI4aHY1QVYwWDI4WkZ0aVJZWk82SFJ5REh1MERMRFNPMmtGcVBtMFhXbTQyY2tWTC1vRUF6SzQ2c1ZlUFlTdGs4aTZVRFNMX3pKSnBQZzB2eGF1clVtZDYtRndmTVFWeW91V2dzTmZ3U1Bsc2E0OWZ1a1lwZXVNd2NhWDZwZ1ZsOGoyV2VMZlNreWVUeFpsdE5DMVZybGl3cm94RGx5TFFHbTNScjhv0gHAAUFVX3lxTE1FUlVMa21KcWViaGZDRUk1TzEtRW5VQnI4Zy12M29Rd2xwcUhfaEtPQUFhb3pVMFg2YS1RNG1NbVdpTGIwMGV3elpVMVVpemF2d3VlQTJCVWh2UzNoaGtiU0l6MzVuMHh6VmdVUEE3QVFMTlJjQU4zM2FfanRHWTVOUV9vTTAtd3U0NDZwSkVnRFlDM0p0ZVFvSmNFRDREemo1ZXJtYVRka195OVRJcUlaQS1aUE5yLW9mSmZtZ2FsWg?oc=5",
+    "sources": [
+      {
+        "source_name": "Слово і Діло",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2UzbWxMNzNxS2VYakI4aHY1QVYwWDI4WkZ0aVJZWk82SFJ5REh1MERMRFNPMmtGcVBtMFhXbTQyY2tWTC1vRUF6SzQ2c1ZlUFlTdGs4aTZVRFNMX3pKSnBQZzB2eGF1clVtZDYtRndmTVFWeW91V2dzTmZ3U1Bsc2E0OWZ1a1lwZXVNd2NhWDZwZ1ZsOGoyV2VMZlNreWVUeFpsdE5DMVZybGl3cm94RGx5TFFHbTNScjhv0gHAAUFVX3lxTE1FUlVMa21KcWViaGZDRUk1TzEtRW5VQnI4Zy12M29Rd2xwcUhfaEtPQUFhb3pVMFg2YS1RNG1NbVdpTGIwMGV3elpVMVVpemF2d3VlQTJCVWh2UzNoaGtiU0l6MzVuMHh6VmdVUEE3QVFMTlJjQU4zM2FfanRHWTVOUV9vTTAtd3U0NDZwSkVnRFlDM0p0ZVFvSmNFRDREemo1ZXJtYVRka195OVRJcUlaQS1aUE5yLW9mSmZtZ2FsWg?oc=5"
+      }
+    ],
+    "is_recent": false
+  },
+  {
+    "date": "18.12.2026 о 18:19",
+    "region_city": "Вінницька область, с. Крижопіль",
+    "facility": "спортзал школи",
+    "description": "Пошкоджено спортзал школи внаслідок ворожої атаки, є постраждалі.",
     "source_name": "Rubryka",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85ZHM3SGxKWHp2dlFhQjhXRURfd21xSDNjbWdIcFVOSzVoTmNPSVBIWFY1YVg1Rm9tcjFRSDJoRVZvajFmTFE3UlZsNWdsNjR3NFlFVkc1TFdsbXZia0toVkpJTVRiN3JCaDFya3p1OA?oc=5",
     "sources": [
